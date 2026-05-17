@@ -1,0 +1,1337 @@
+{
+  "body": {
+    "fontFamily": "Inter, sans-serif",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "letterSpacing": "-0.3px",
+    "color": "rgb(19, 33, 40)",
+    "backgroundColor": "rgb(255, 255, 255)",
+    "padding": "0px",
+    "margin": "0px"
+  },
+  "h1": {
+    "fontFamily": "\"Droid Serif\", serif",
+    "fontSize": "72px",
+    "fontWeight": "400",
+    "lineHeight": "86.4px",
+    "letterSpacing": "-0.72px",
+    "color": "rgb(19, 33, 40)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "padding": "0px",
+    "margin": "0px 0px 24px"
+  },
+  "hero": {
+    "fontFamily": "Inter, sans-serif",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "letterSpacing": "-0.3px",
+    "color": "rgb(19, 33, 40)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "padding": "128px 0px",
+    "margin": "0px"
+  },
+  "fonts": [
+    "sans-serif",
+    "Inter, sans-serif"
+  ],
+  "allImages": [
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/698d8c6661bb31a39819059a_Screenshot.png",
+      "alt": "Glowing green 3D mesh sphere with wave-like dotted patterns.",
+      "width": 0,
+      "height": 0,
+      "className": "cover-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/698c948cdc844447763ec326_Group%202087326735.png",
+      "alt": "Portrait of a man with short dark hair, beard, and glasses wearing a light-colored shirt, with an overlay showing name Pablo N., AI Engineer, and a GitHub icon.",
+      "width": 0,
+      "height": 0,
+      "className": "cover-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/698c9d6904b388752a705868_Group%202087326724.png",
+      "alt": "Course progress dashboard showing AI In Production with Deploy & Cloud Architectures fully completed and LLMOps & CI/CD completed.",
+      "width": 0,
+      "height": 0,
+      "className": "cover-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/698d8db40a9edb074c999d83_hgfghf%201.png",
+      "alt": "Collage with smiling individuals and logos of Microsoft, Goldman Sachs, and SoFi on a light green background.",
+      "width": 0,
+      "height": 0,
+      "className": "cover-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/698dd51042a77b1882c84383_I1.png",
+      "alt": "Five orange stars above a testimonial quote from Mark Schaefer of GitHub about Andela breaking down geographical borders to find talent, save costs, and build solutions faster, with GitHub logo.",
+      "width": 0,
+      "height": 0,
+      "className": "cover-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0e08547cf74e68bbe85b_g2%20badge.svg",
+      "alt": "G2 review badge",
+      "width": 33,
+      "height": 32,
+      "className": ""
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0e0812c175cc6ad5d6d7_star.svg",
+      "alt": "Star icon",
+      "width": 21,
+      "height": 20,
+      "className": ""
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0e0812c175cc6ad5d6d7_star.svg",
+      "alt": "Star icon",
+      "width": 21,
+      "height": 20,
+      "className": ""
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0e0812c175cc6ad5d6d7_star.svg",
+      "alt": "Star icon",
+      "width": 21,
+      "height": 20,
+      "className": ""
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0e0812c175cc6ad5d6d7_star.svg",
+      "alt": "Star icon",
+      "width": 21,
+      "height": 20,
+      "className": ""
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/6913ce3f7673813b50f8f668_dac4c4653c90ca0e19bc64e4ff23abb6_half%20star.svg",
+      "alt": "Half star icon",
+      "width": 24,
+      "height": 24,
+      "className": ""
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/6913ca962244712318b37576_Lattice_idYmLD7Ypk_0%201.png",
+      "alt": "Lattice company logo",
+      "width": 244,
+      "height": 42,
+      "className": "logo-marquee_image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/6913ca9652c340d2d590badb_Goldman%20Sachs_Logo_0%202.png",
+      "alt": "Goldman Sachs",
+      "width": 172,
+      "height": 72,
+      "className": "logo-marquee_image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/6913ca96d4897f46b34400e1_SoFi_ids9d_MXAK_0%201.png",
+      "alt": "SoFi",
+      "width": 168,
+      "height": 48,
+      "className": "logo-marquee_image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/6913ca96e756467125e811cb_Capital%20One_idsonekyTy_0%201.png",
+      "alt": "Capital One",
+      "width": 196,
+      "height": 70,
+      "className": "logo-marquee_image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/6913ca96845e6f0707fbd252_The%20Weather%20Company_idFDba8mcm_1%201.png",
+      "alt": "The Weather Company logo with a stylized water droplet.",
+      "width": 96,
+      "height": 74,
+      "className": "logo-marquee_image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/6913ca96707a0160c7a195c2_Resy_idF_NIqpvs_1%201.png",
+      "alt": "RESY brand logo with stylized black letters on a gray background.",
+      "width": 142,
+      "height": 62,
+      "className": "logo-marquee_image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/6913ca96fa5aa58227d0341c_Johnson%20%26%20Johnson_Logo_0%201.png",
+      "alt": "Johnson & Johnson",
+      "width": 364,
+      "height": 34,
+      "className": "logo-marquee_image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/6913ca96adf3cdf316b9d37e_Indeed_iduIR7_80I_0%201.png",
+      "alt": "Indeed company logo",
+      "width": 232,
+      "height": 62,
+      "className": "logo-marquee_image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/6913ca96108bad9a0c7986f6_GitHub_logo_2013%201.png",
+      "alt": "GitHub",
+      "width": 196,
+      "height": 54,
+      "className": "logo-marquee_image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/6913ca96b29be222e43cca85_Coursera_idzX4nGXpr_0%201.png",
+      "alt": "Coursera wordmark logo.",
+      "width": 290,
+      "height": 94,
+      "className": "logo-marquee_image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/6913ca96674d2d29e7f67b0e_WPP_Logo_0%201.png",
+      "alt": "WPP logo formed by a pattern of small interconnected hexagons.",
+      "width": 192,
+      "height": 58,
+      "className": "logo-marquee_image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/6913ca963fb37126e549c161_Gopuff_idL4KxNiH7_0%201.png",
+      "alt": "Gopuff",
+      "width": 192,
+      "height": 62,
+      "className": "logo-marquee_image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/6913ca962244712318b37576_Lattice_idYmLD7Ypk_0%201.png",
+      "alt": "Lattice company logo",
+      "width": 244,
+      "height": 42,
+      "className": "logo-marquee_image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/6913ca9652c340d2d590badb_Goldman%20Sachs_Logo_0%202.png",
+      "alt": "Goldman Sachs",
+      "width": 172,
+      "height": 72,
+      "className": "logo-marquee_image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/6913ca96d4897f46b34400e1_SoFi_ids9d_MXAK_0%201.png",
+      "alt": "SoFi",
+      "width": 168,
+      "height": 48,
+      "className": "logo-marquee_image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/6913ca96e756467125e811cb_Capital%20One_idsonekyTy_0%201.png",
+      "alt": "Capital One",
+      "width": 196,
+      "height": 70,
+      "className": "logo-marquee_image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/6913ca96845e6f0707fbd252_The%20Weather%20Company_idFDba8mcm_1%201.png",
+      "alt": "The Weather Company logo with a stylized water droplet.",
+      "width": 96,
+      "height": 74,
+      "className": "logo-marquee_image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/6913ca96707a0160c7a195c2_Resy_idF_NIqpvs_1%201.png",
+      "alt": "RESY brand logo with stylized black letters on a gray background.",
+      "width": 142,
+      "height": 62,
+      "className": "logo-marquee_image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/6913ca96fa5aa58227d0341c_Johnson%20%26%20Johnson_Logo_0%201.png",
+      "alt": "Johnson & Johnson",
+      "width": 364,
+      "height": 34,
+      "className": "logo-marquee_image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/6913ca96adf3cdf316b9d37e_Indeed_iduIR7_80I_0%201.png",
+      "alt": "Indeed company logo",
+      "width": 232,
+      "height": 62,
+      "className": "logo-marquee_image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/6913ca96108bad9a0c7986f6_GitHub_logo_2013%201.png",
+      "alt": "GitHub",
+      "width": 196,
+      "height": 54,
+      "className": "logo-marquee_image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/6913ca96b29be222e43cca85_Coursera_idzX4nGXpr_0%201.png",
+      "alt": "Coursera wordmark logo.",
+      "width": 290,
+      "height": 94,
+      "className": "logo-marquee_image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/6913ca96674d2d29e7f67b0e_WPP_Logo_0%201.png",
+      "alt": "WPP logo formed by a pattern of small interconnected hexagons.",
+      "width": 192,
+      "height": 58,
+      "className": "logo-marquee_image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/6913ca963fb37126e549c161_Gopuff_idL4KxNiH7_0%201.png",
+      "alt": "Gopuff",
+      "width": 192,
+      "height": 62,
+      "className": "logo-marquee_image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0e08547cf74e68bbe85b_g2%20badge.svg",
+      "alt": "G2 review badge",
+      "width": 33,
+      "height": 32,
+      "className": "bedge-icon"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0e0812c175cc6ad5d6d7_star.svg",
+      "alt": "Star icon",
+      "width": 21,
+      "height": 20,
+      "className": "star-rating"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0e0812c175cc6ad5d6d7_star.svg",
+      "alt": "Star icon",
+      "width": 21,
+      "height": 20,
+      "className": "star-rating"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0e0812c175cc6ad5d6d7_star.svg",
+      "alt": "Star icon",
+      "width": 21,
+      "height": 20,
+      "className": "star-rating"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0e0812c175cc6ad5d6d7_star.svg",
+      "alt": "Star icon",
+      "width": 21,
+      "height": 20,
+      "className": "star-rating"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/6913ce3f7673813b50f8f668_dac4c4653c90ca0e19bc64e4ff23abb6_half%20star.svg",
+      "alt": "Half star icon",
+      "width": 24,
+      "height": 24,
+      "className": "star-rating"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0e0812c175cc6ad5d6d7_star.svg",
+      "alt": "Star icon",
+      "width": 21,
+      "height": 20,
+      "className": "star-icon"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0e0812c175cc6ad5d6d7_star.svg",
+      "alt": "Star icon",
+      "width": 21,
+      "height": 20,
+      "className": "star-icon"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0e0812c175cc6ad5d6d7_star.svg",
+      "alt": "Star icon",
+      "width": 21,
+      "height": 20,
+      "className": "star-icon"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0e0812c175cc6ad5d6d7_star.svg",
+      "alt": "Star icon",
+      "width": 21,
+      "height": 20,
+      "className": "star-icon"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0e0812c175cc6ad5d6d7_star.svg",
+      "alt": "Star icon",
+      "width": 21,
+      "height": 20,
+      "className": "star-icon"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0fa8e1d6ed4dfa9e592e_isg.png",
+      "alt": "ISG company logo with white letters on a dark blue background.",
+      "width": 96,
+      "height": 96,
+      "className": "testimonial-icon"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0e0812c175cc6ad5d6d7_star.svg",
+      "alt": "Star icon",
+      "width": 21,
+      "height": 20,
+      "className": "star-icon"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0e0812c175cc6ad5d6d7_star.svg",
+      "alt": "Star icon",
+      "width": 21,
+      "height": 20,
+      "className": "star-icon"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0e0812c175cc6ad5d6d7_star.svg",
+      "alt": "Star icon",
+      "width": 21,
+      "height": 20,
+      "className": "star-icon"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0e0812c175cc6ad5d6d7_star.svg",
+      "alt": "Star icon",
+      "width": 21,
+      "height": 20,
+      "className": "star-icon"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0e0812c175cc6ad5d6d7_star.svg",
+      "alt": "Star icon",
+      "width": 21,
+      "height": 20,
+      "className": "star-icon"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc10bcf4385aec6f578ff6_Reviewer%20Logo%20Container.png",
+      "alt": "Goldman Sachs",
+      "width": 96,
+      "height": 96,
+      "className": "testimonial-icon"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0e0812c175cc6ad5d6d7_star.svg",
+      "alt": "Star icon",
+      "width": 21,
+      "height": 20,
+      "className": "star-icon"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0e0812c175cc6ad5d6d7_star.svg",
+      "alt": "Star icon",
+      "width": 21,
+      "height": 20,
+      "className": "star-icon"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0e0812c175cc6ad5d6d7_star.svg",
+      "alt": "Star icon",
+      "width": 21,
+      "height": 20,
+      "className": "star-icon"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0e0812c175cc6ad5d6d7_star.svg",
+      "alt": "Star icon",
+      "width": 21,
+      "height": 20,
+      "className": "star-icon"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0e0812c175cc6ad5d6d7_star.svg",
+      "alt": "Star icon",
+      "width": 21,
+      "height": 20,
+      "className": "star-icon"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc10c43ddeed7cedcca852_Reviewer%20Logo%20Container%20(1).png",
+      "alt": "GitHub",
+      "width": 96,
+      "height": 97,
+      "className": "testimonial-icon"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0e0812c175cc6ad5d6d7_star.svg",
+      "alt": "Star icon",
+      "width": 21,
+      "height": 20,
+      "className": "star-icon"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0e0812c175cc6ad5d6d7_star.svg",
+      "alt": "Star icon",
+      "width": 21,
+      "height": 20,
+      "className": "star-icon"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0e0812c175cc6ad5d6d7_star.svg",
+      "alt": "Star icon",
+      "width": 21,
+      "height": 20,
+      "className": "star-icon"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0e0812c175cc6ad5d6d7_star.svg",
+      "alt": "Star icon",
+      "width": 21,
+      "height": 20,
+      "className": "star-icon"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0e0812c175cc6ad5d6d7_star.svg",
+      "alt": "Star icon",
+      "width": 21,
+      "height": 20,
+      "className": "star-icon"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc10cad4d6c2eb68a00790_Reviewer%20Logo%20Container%20(2).png",
+      "alt": "The Weather Channel logo in white text on blue background.",
+      "width": 96,
+      "height": 96,
+      "className": "testimonial-icon"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0bec5564b21251f8a41b_Checkbox.svg",
+      "alt": "arrow",
+      "width": 20,
+      "height": 20,
+      "className": "feature_icon-wrapper"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0bec5564b21251f8a41b_Checkbox.svg",
+      "alt": "Arrow",
+      "width": 20,
+      "height": 20,
+      "className": "feature_icon-wrapper"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0bec5564b21251f8a41b_Checkbox.svg",
+      "alt": "arrow",
+      "width": 20,
+      "height": 20,
+      "className": "feature_icon-wrapper"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/6968ddd427f59f49868302e3_5%201.png",
+      "alt": "Man with dark hair and beard wearing glasses and a light denim shirt looking confidently at the camera.",
+      "width": 0,
+      "height": 0,
+      "className": "cover-image mobile-story-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/698db51dd681f398becb4024_Image%20container%20(1)%20(1).png",
+      "alt": "Man with dark hair, beard, and glasses wearing a light grey button-up shirt looking confidently at the camera.",
+      "width": 1200,
+      "height": 1030,
+      "className": "cover-image hide-mobile"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/6968dc3f2e14f052eb9bc93b_Profile%20container%201.png",
+      "alt": "Profile card showing name Pablo N., title AI Engineer, and GitHub icon with label.",
+      "width": 1132,
+      "height": 592,
+      "className": "story-image-info-wrap"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0bec5564b21251f8a41b_Checkbox.svg",
+      "alt": "arrow",
+      "width": 20,
+      "height": 20,
+      "className": "feature_icon-wrapper"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0bec5564b21251f8a41b_Checkbox.svg",
+      "alt": "arrow",
+      "width": 20,
+      "height": 20,
+      "className": "feature_icon-wrapper"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0bec5564b21251f8a41b_Checkbox.svg",
+      "alt": "arrow",
+      "width": 20,
+      "height": 20,
+      "className": "feature_icon-wrapper"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0bec5564b21251f8a41b_Checkbox.svg",
+      "alt": "arrow",
+      "width": 20,
+      "height": 20,
+      "className": "feature_icon-wrapper"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/698db6e7f9711c4f6779dddb_Image%20container%20(2).png",
+      "alt": "Interface titled 'Revenue ops agent' for Business Intelligence automation showing a CSV file named H2 Churn Forecasting with a task to calculate total unique customers by risk category, and buttons labeled Data and Frameworks below.",
+      "width": 2097,
+      "height": 1800,
+      "className": "cover-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0bec5564b21251f8a41b_Checkbox.svg",
+      "alt": "",
+      "width": 20,
+      "height": 20,
+      "className": "feature_icon-wrapper"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0bec5564b21251f8a41b_Checkbox.svg",
+      "alt": "",
+      "width": 20,
+      "height": 20,
+      "className": "feature_icon-wrapper"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0bec5564b21251f8a41b_Checkbox.svg",
+      "alt": "",
+      "width": 20,
+      "height": 20,
+      "className": "feature_icon-wrapper"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc0bec5564b21251f8a41b_Checkbox.svg",
+      "alt": "",
+      "width": 20,
+      "height": 20,
+      "className": "feature_icon-wrapper"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/698db3e494ddf851d1e9c74b_Group%202087326724.png",
+      "alt": "Progress list for AI in Production with four categories: Deploy & Cloud Architectures (7/7 completed, AWS icon), LLMOps & CI/CD (5/5 completed, Docker icon), Observability & Monitoring (2/5 completed, Grafana icon), and Security, Governance, and Cost (0/7 completed).",
+      "width": 0,
+      "height": 0,
+      "className": "tas-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/6968e71e55304ad9deea06fc_Case%20Study%20Image.png",
+      "alt": "Smiling woman with braided hair wearing a black T-shirt that says 'Karibu Nairobi' standing in front of a yellow corrugated wall.",
+      "width": 0,
+      "height": 0,
+      "className": "cover-image andela-img"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/6968e77e11ee5e447502ccff_andela_logo.svg",
+      "alt": "Andela logo",
+      "width": 0,
+      "height": 0,
+      "className": "andela-logo"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/6969051fb3baa4b3860c7163_Icon(3)%201.png",
+      "alt": "Google logo with blue, red, yellow, and green colors.",
+      "width": 0,
+      "height": 0,
+      "className": "sq-icon-small"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/6969028c5b0237f2442726cb_NVIDIA_Symbol_1%201.png",
+      "alt": "NVIDIA logo",
+      "width": 0,
+      "height": 0,
+      "className": "nvidia-icon"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/696905565b8420b6d98da32a_Icon.png",
+      "alt": "Kubernetes logo featuring a white ship wheel inside a blue hexagon.",
+      "width": 0,
+      "height": 0,
+      "className": "sq-icon-small"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/696903086f9bbe1ac257c6d1_id221exXmh_1750882768077%202.png",
+      "alt": "AWS logo with orange arrow forming a smile under letters.",
+      "width": 0,
+      "height": 0,
+      "className": ""
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/696904c927d468c62b6e71f4_Icon.png",
+      "alt": "Microsoft Azure logo",
+      "width": 0,
+      "height": 0,
+      "className": "sq-icon-small"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/696903588cdec76e361ddbce_id3TxmQZUx_1753216673442%201.png",
+      "alt": "Meta company logo.",
+      "width": 0,
+      "height": 0,
+      "className": ""
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/696a2384dd3eb1f353779528_Logo.png",
+      "alt": "GitHub",
+      "width": 0,
+      "height": 0,
+      "className": "case-study_logo margin-2xl"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/6937730f2225cebcb45aad43_image.png",
+      "alt": "Black silhouette of a cat inside a white circle on a dark blue background with geometric shapes.",
+      "width": 0,
+      "height": 0,
+      "className": "cover-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/693771ef14adc53803408908_Frame%202087327136.png",
+      "alt": "gopuff",
+      "width": 0,
+      "height": 0,
+      "className": "case-study_logo gopuff"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/69377337daf11bebf1ff677b_2.jpg",
+      "alt": "Woman with braided hair holding a shopping bag reaching for a drink on a grocery store shelf filled with beverages.",
+      "width": 1440,
+      "height": 1166,
+      "className": "cover-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/696a261d39c4e053adc5033e_Frame%202087327138.png",
+      "alt": "SoFi logo.",
+      "width": 0,
+      "height": 0,
+      "className": "case-study_logo sofi"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/6937735139516d07b5f2dddd_image%20(1).png",
+      "alt": "Smartphone screen showing a SoFi banking app with a total balance of $4,027.41 and a SoFi World Debit Mastercard card.",
+      "width": 1440,
+      "height": 1166,
+      "className": "cover-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc6a1dd0e26ad26f559a68_Logo(4)%201%20(1).png",
+      "alt": "GitHub",
+      "width": 0,
+      "height": 0,
+      "className": "case-study_logo git"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/693771ef14adc53803408908_Frame%202087327136.png",
+      "alt": "gopuff",
+      "width": 0,
+      "height": 0,
+      "className": "case-study_logo gopuff-small"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/693771ef66b57f3048fe1570_Frame%202087327137.png",
+      "alt": "SoFi",
+      "width": 0,
+      "height": 0,
+      "className": "case-study_logo gopuff-small"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/68defb4927a7414fe16507d4_Testimonial%20Image%20Container%20(7).png",
+      "alt": "",
+      "width": 85,
+      "height": 85,
+      "className": "talent-slider_logo"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69c104f7e6691c10c50ab707_Hammad.png",
+      "alt": "",
+      "width": 1440,
+      "height": 2400,
+      "className": "talent-slider_bg-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/68deefeaacada62240afa229_Testimonial%20Image%20Container%20(1).png",
+      "alt": "",
+      "width": 84,
+      "height": 85,
+      "className": "talent-slider_logo"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69c11613fbd8abfea21cd472_Taiwo.png",
+      "alt": "",
+      "width": 1440,
+      "height": 2400,
+      "className": "talent-slider_bg-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/68deefb09d4883a19f9f9785_Testimonial%20Image%20Container.png",
+      "alt": "",
+      "width": 84,
+      "height": 85,
+      "className": "talent-slider_logo"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69c11609b6e8cfff00067b93_Syed%20A.png",
+      "alt": "",
+      "width": 1440,
+      "height": 2400,
+      "className": "talent-slider_bg-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/68def01646efdb3798594907_Testimonial%20Image%20Container%20(2).png",
+      "alt": "",
+      "width": 86,
+      "height": 85,
+      "className": "talent-slider_logo"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69c1161ae5c4226219fe8220_El%20Moatasem.png",
+      "alt": "",
+      "width": 1440,
+      "height": 2400,
+      "className": "talent-slider_bg-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69b9760bedf8dd99ee2d130d_Testimonial%20Image%20Container.png",
+      "alt": "",
+      "width": 84,
+      "height": 84,
+      "className": "talent-slider_logo"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69c104ab6eb482509053c804_Rachana%20B.png",
+      "alt": "",
+      "width": 1440,
+      "height": 2400,
+      "className": "talent-slider_bg-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/68def0e7076650a8b3b34e2b_Testimonial%20Image%20Container%20(6).png",
+      "alt": "",
+      "width": 85,
+      "height": 85,
+      "className": "talent-slider_logo"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69c104d25250ac450d49c4c5_Muhammed.png",
+      "alt": "",
+      "width": 1440,
+      "height": 2400,
+      "className": "talent-slider_bg-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/68def05f0aa3a69217347f03_Testimonial%20Image%20Container%20(4).png",
+      "alt": "",
+      "width": 85,
+      "height": 85,
+      "className": "talent-slider_logo"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69c104c5b778117c9897bc7b_Abhik.png",
+      "alt": "",
+      "width": 1440,
+      "height": 2400,
+      "className": "talent-slider_bg-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/68def039460b8ae841c65a48_Testimonial%20Image%20Container%20(3).png",
+      "alt": "",
+      "width": 85,
+      "height": 85,
+      "className": "talent-slider_logo"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69c116422cbd98e5b5e63d02_Container%20(2).png",
+      "alt": "",
+      "width": 360,
+      "height": 600,
+      "className": "talent-slider_bg-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/68def086e3a06c41a9a3b6ec_Testimonial%20Image%20Container%20(5).png",
+      "alt": "",
+      "width": 85,
+      "height": 85,
+      "className": "talent-slider_logo"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69c104eaf135bdcf35adf353_Neraj.png",
+      "alt": "",
+      "width": 1440,
+      "height": 2400,
+      "className": "talent-slider_bg-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/68deefb09d4883a19f9f9785_Testimonial%20Image%20Container.png",
+      "alt": "",
+      "width": 84,
+      "height": 85,
+      "className": "talent-slider_logo"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69c104de93dacbf020ed5f90_Olawale.png",
+      "alt": "",
+      "width": 1440,
+      "height": 2400,
+      "className": "talent-slider_bg-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69b976cc4d3650b922e09252_Testimonial%20Image%20Container%20(2).avif",
+      "alt": "",
+      "width": 84,
+      "height": 84,
+      "className": "talent-slider_logo"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69c104a37374f99b3b219416_Taiwoo.png",
+      "alt": "",
+      "width": 1440,
+      "height": 2400,
+      "className": "talent-slider_bg-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/68defb4927a7414fe16507d4_Testimonial%20Image%20Container%20(7).png",
+      "alt": "",
+      "width": 85,
+      "height": 85,
+      "className": "talent-slider_logo"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69c104f7e6691c10c50ab707_Hammad.png",
+      "alt": "",
+      "width": 1440,
+      "height": 2400,
+      "className": "talent-slider_bg-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/68deefeaacada62240afa229_Testimonial%20Image%20Container%20(1).png",
+      "alt": "",
+      "width": 84,
+      "height": 85,
+      "className": "talent-slider_logo"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69c11613fbd8abfea21cd472_Taiwo.png",
+      "alt": "",
+      "width": 1440,
+      "height": 2400,
+      "className": "talent-slider_bg-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/68deefb09d4883a19f9f9785_Testimonial%20Image%20Container.png",
+      "alt": "",
+      "width": 84,
+      "height": 85,
+      "className": "talent-slider_logo"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69c11609b6e8cfff00067b93_Syed%20A.png",
+      "alt": "",
+      "width": 1440,
+      "height": 2400,
+      "className": "talent-slider_bg-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/68def01646efdb3798594907_Testimonial%20Image%20Container%20(2).png",
+      "alt": "",
+      "width": 86,
+      "height": 85,
+      "className": "talent-slider_logo"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69c1161ae5c4226219fe8220_El%20Moatasem.png",
+      "alt": "",
+      "width": 1440,
+      "height": 2400,
+      "className": "talent-slider_bg-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69b9760bedf8dd99ee2d130d_Testimonial%20Image%20Container.png",
+      "alt": "",
+      "width": 84,
+      "height": 84,
+      "className": "talent-slider_logo"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69c104ab6eb482509053c804_Rachana%20B.png",
+      "alt": "",
+      "width": 1440,
+      "height": 2400,
+      "className": "talent-slider_bg-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/68def0e7076650a8b3b34e2b_Testimonial%20Image%20Container%20(6).png",
+      "alt": "",
+      "width": 85,
+      "height": 85,
+      "className": "talent-slider_logo"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69c104d25250ac450d49c4c5_Muhammed.png",
+      "alt": "",
+      "width": 1440,
+      "height": 2400,
+      "className": "talent-slider_bg-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/68def05f0aa3a69217347f03_Testimonial%20Image%20Container%20(4).png",
+      "alt": "",
+      "width": 85,
+      "height": 85,
+      "className": "talent-slider_logo"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69c104c5b778117c9897bc7b_Abhik.png",
+      "alt": "",
+      "width": 1440,
+      "height": 2400,
+      "className": "talent-slider_bg-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/68def039460b8ae841c65a48_Testimonial%20Image%20Container%20(3).png",
+      "alt": "",
+      "width": 85,
+      "height": 85,
+      "className": "talent-slider_logo"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69c116422cbd98e5b5e63d02_Container%20(2).png",
+      "alt": "",
+      "width": 360,
+      "height": 600,
+      "className": "talent-slider_bg-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/68def086e3a06c41a9a3b6ec_Testimonial%20Image%20Container%20(5).png",
+      "alt": "",
+      "width": 85,
+      "height": 85,
+      "className": "talent-slider_logo"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69c104eaf135bdcf35adf353_Neraj.png",
+      "alt": "",
+      "width": 1440,
+      "height": 2400,
+      "className": "talent-slider_bg-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/68deefb09d4883a19f9f9785_Testimonial%20Image%20Container.png",
+      "alt": "",
+      "width": 84,
+      "height": 85,
+      "className": "talent-slider_logo"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69c104de93dacbf020ed5f90_Olawale.png",
+      "alt": "",
+      "width": 1440,
+      "height": 2400,
+      "className": "talent-slider_bg-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69b976cc4d3650b922e09252_Testimonial%20Image%20Container%20(2).avif",
+      "alt": "",
+      "width": 84,
+      "height": 84,
+      "className": "talent-slider_logo"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69c104a37374f99b3b219416_Taiwoo.png",
+      "alt": "",
+      "width": 1440,
+      "height": 2400,
+      "className": "talent-slider_bg-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/68defb4927a7414fe16507d4_Testimonial%20Image%20Container%20(7).png",
+      "alt": "",
+      "width": 85,
+      "height": 85,
+      "className": "talent-slider_logo"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69c104f7e6691c10c50ab707_Hammad.png",
+      "alt": "",
+      "width": 1440,
+      "height": 2400,
+      "className": "talent-slider_bg-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/68deefeaacada62240afa229_Testimonial%20Image%20Container%20(1).png",
+      "alt": "",
+      "width": 84,
+      "height": 85,
+      "className": "talent-slider_logo"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69c11613fbd8abfea21cd472_Taiwo.png",
+      "alt": "",
+      "width": 1440,
+      "height": 2400,
+      "className": "talent-slider_bg-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/68deefb09d4883a19f9f9785_Testimonial%20Image%20Container.png",
+      "alt": "",
+      "width": 84,
+      "height": 85,
+      "className": "talent-slider_logo"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69c11609b6e8cfff00067b93_Syed%20A.png",
+      "alt": "",
+      "width": 1440,
+      "height": 2400,
+      "className": "talent-slider_bg-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/68def01646efdb3798594907_Testimonial%20Image%20Container%20(2).png",
+      "alt": "",
+      "width": 86,
+      "height": 85,
+      "className": "talent-slider_logo"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69c1161ae5c4226219fe8220_El%20Moatasem.png",
+      "alt": "",
+      "width": 1440,
+      "height": 2400,
+      "className": "talent-slider_bg-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69b9760bedf8dd99ee2d130d_Testimonial%20Image%20Container.png",
+      "alt": "",
+      "width": 84,
+      "height": 84,
+      "className": "talent-slider_logo"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69c104ab6eb482509053c804_Rachana%20B.png",
+      "alt": "",
+      "width": 1440,
+      "height": 2400,
+      "className": "talent-slider_bg-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/68def0e7076650a8b3b34e2b_Testimonial%20Image%20Container%20(6).png",
+      "alt": "",
+      "width": 85,
+      "height": 85,
+      "className": "talent-slider_logo"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69c104d25250ac450d49c4c5_Muhammed.png",
+      "alt": "",
+      "width": 1440,
+      "height": 2400,
+      "className": "talent-slider_bg-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/68def05f0aa3a69217347f03_Testimonial%20Image%20Container%20(4).png",
+      "alt": "",
+      "width": 85,
+      "height": 85,
+      "className": "talent-slider_logo"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69c104c5b778117c9897bc7b_Abhik.png",
+      "alt": "",
+      "width": 1440,
+      "height": 2400,
+      "className": "talent-slider_bg-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/68def039460b8ae841c65a48_Testimonial%20Image%20Container%20(3).png",
+      "alt": "",
+      "width": 85,
+      "height": 85,
+      "className": "talent-slider_logo"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69c116422cbd98e5b5e63d02_Container%20(2).png",
+      "alt": "",
+      "width": 360,
+      "height": 600,
+      "className": "talent-slider_bg-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/68def086e3a06c41a9a3b6ec_Testimonial%20Image%20Container%20(5).png",
+      "alt": "",
+      "width": 85,
+      "height": 85,
+      "className": "talent-slider_logo"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69c104eaf135bdcf35adf353_Neraj.png",
+      "alt": "",
+      "width": 1440,
+      "height": 2400,
+      "className": "talent-slider_bg-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/68deefb09d4883a19f9f9785_Testimonial%20Image%20Container.png",
+      "alt": "",
+      "width": 84,
+      "height": 85,
+      "className": "talent-slider_logo"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69c104de93dacbf020ed5f90_Olawale.png",
+      "alt": "",
+      "width": 1440,
+      "height": 2400,
+      "className": "talent-slider_bg-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69b976cc4d3650b922e09252_Testimonial%20Image%20Container%20(2).avif",
+      "alt": "",
+      "width": 84,
+      "height": 84,
+      "className": "talent-slider_logo"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/69c104a37374f99b3b219416_Taiwoo.png",
+      "alt": "",
+      "width": 1440,
+      "height": 2400,
+      "className": "talent-slider_bg-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/69167afce1785fae402cd2de_linkedin-newsletter%201.png",
+      "alt": "Keyboard style buttons showing Ctrl + Build command.",
+      "width": 0,
+      "height": 0,
+      "className": "margin-xl"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/696a43214c96c27e6d413bd8_1.png",
+      "alt": "",
+      "width": 0,
+      "height": 0,
+      "className": "cover-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/696a438fca32872b689e589b_2.png",
+      "alt": "",
+      "width": 0,
+      "height": 0,
+      "className": "cover-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68dc38f0da616a6387dd2308/696a43bfcf7b746ec2f7166a_2.png",
+      "alt": "",
+      "width": 0,
+      "height": 0,
+      "className": "cover-image"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dedfe25e096c03593cf88f_Icon.svg",
+      "alt": "Decorative graphic element",
+      "width": 0,
+      "height": 0,
+      "className": "form_error-icon"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dec0e0a6db53b21c03b7c4_Arrow%20icon.svg",
+      "alt": "Right arrow icon",
+      "width": 20,
+      "height": 20,
+      "className": "button-arrow"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/697a0d1c0141a90be5fdf98f_Image%20container.png",
+      "alt": "Profile card of Samantha C., Senior Data Analyst based in Brazil, GMT+2 with 4 hours overlap, earning $6,500 - $8,500 per month.",
+      "width": 0,
+      "height": 0,
+      "className": "cover-image cta-img1"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/697a0da89b9682125e9675b4_Image%20container%20(1).png",
+      "alt": "Profile card of Samantha C., Senior Data Analyst from Brazil, GMT+2 timezone, with 4 hours overlap and salary range $6,500 - 8,500 per month.",
+      "width": 0,
+      "height": 0,
+      "className": "cta-img2"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dedfe25e096c03593cf88f_Icon.svg",
+      "alt": "Decorative graphic element",
+      "width": 0,
+      "height": 0,
+      "className": "form_error-icon"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dec0e0a6db53b21c03b7c4_Arrow%20icon.svg",
+      "alt": "Right arrow icon",
+      "width": 20,
+      "height": 20,
+      "className": "button-arrow"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/69167c69616a51c96d8b6e10_Frame%202087327132.svg",
+      "alt": "Decorative graphic element",
+      "width": 135,
+      "height": 53,
+      "className": "floating-pointer_image is-blog"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/692779136dd86ef9a18cc173_Case%20Study.png",
+      "alt": "Green button with rounded edges labeled 'Read full case study' and a small white paper airplane icon to the right.",
+      "width": 390,
+      "height": 106,
+      "className": "floating-pointer_image is-case-study"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/692779fe4acd9fe03f224760_Learn%20More.png",
+      "alt": "Green button with white text saying Learn More and a small arrow pointing up and right.",
+      "width": 260,
+      "height": 106,
+      "className": "floating-pointer_image is-cards"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/69b2b87d88b723bf4373d094_andela_logo.svg",
+      "alt": "Andela logo",
+      "width": 0,
+      "height": 0,
+      "className": "footer_logo"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc3245f1834584d57dc9c8_andela_decoration.svg",
+      "alt": "Decorative graphic element",
+      "width": 0,
+      "height": 0,
+      "className": "footer_cta-decoration"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc3245f1834584d57dc9c8_andela_decoration.svg",
+      "alt": "Decorative graphic element",
+      "width": 0,
+      "height": 0,
+      "className": "footer_cta-decoration"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc3245f1834584d57dc9c8_andela_decoration.svg",
+      "alt": "Decorative graphic element",
+      "width": 0,
+      "height": 0,
+      "className": "footer_cta-decoration"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/68dc3245f1834584d57dc9c8_andela_decoration.svg",
+      "alt": "Decorative graphic element",
+      "width": 0,
+      "height": 0,
+      "className": "footer_cta-decoration"
+    },
+    {
+      "src": "https://bat.bing.com/action/0?ti=97150957&tm=gtm002&Ver=2&mid=1b600353-1acc-4376-9650-e6f876901a4d&bo=1&sid=63833080519911f1b07167f14c254ce4&vid=63834cc0519911f1845da9d3e7c803cd&vids=1&msclkid=N&pi=0&lg=en-US&sw=1440&sh=900&sc=24&nwd=1&tl=The%20Human%20Layer%20Powering%20Production%20AI&p=https%3A%2F%2Fwww.andela.com%2F&r=&lt=1423&evt=pageLoad&sv=2&cdb=AQAS&rn=748398",
+      "alt": "",
+      "width": 0,
+      "height": 0,
+      "className": ""
+    },
+    {
+      "src": "https://bat.bing.com/action/0?ti=97150957&tm=gtm002&Ver=2&mid=1b600353-1acc-4376-9650-e6f876901a4d&bo=2&sid=63833080519911f1b07167f14c254ce4&vid=63834cc0519911f1845da9d3e7c803cd&vids=0&msclkid=N&ec=Engagement03_FormHalf&gc=USD&tpp=1&ea=Engagement03_FormHalf&en=Y&p=https%3A%2F%2Fwww.andela.com%2F&sw=1440&sh=900&sc=24&nwd=1&evt=custom&cdb=AQAS&rn=704965",
+      "alt": "",
+      "width": 0,
+      "height": 0,
+      "className": ""
+    },
+    {
+      "src": "https://bat.bing.com/action/0?ti=97150957&tm=gtm002&Ver=2&mid=1b600353-1acc-4376-9650-e6f876901a4d&bo=3&sid=63833080519911f1b07167f14c254ce4&vid=63834cc0519911f1845da9d3e7c803cd&vids=0&msclkid=N&ec=Engagement04_FormFull&gc=USD&tpp=1&ea=Engagement04_FormFull&en=Y&p=https%3A%2F%2Fwww.andela.com%2F&sw=1440&sh=900&sc=24&nwd=1&evt=custom&cdb=AQAS&rn=316272",
+      "alt": "",
+      "width": 0,
+      "height": 0,
+      "className": ""
+    }
+  ],
+  "svgs": 78
+}
