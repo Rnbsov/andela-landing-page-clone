@@ -3,9 +3,9 @@
 import React, { useEffect, useRef, useState } from "react";
 
 const stats = [
-  { value: 17, suffix: "K", label: "certified AI-native engineers" },
-  { value: 200, suffix: "K+", label: "talent trained on emerging technologies" },
-  { value: 98, suffix: "%", label: "enterprise client satisfaction" },
+  { value: 50, suffix: "+", label: "companies hiring with GrowHR" },
+  { value: 12, suffix: "K+", label: "candidates processed through ATS" },
+  { value: 95, suffix: "%", label: "customer satisfaction rating" },
 ];
 
 function AnimatedCounter({ value, suffix }: { value: number; suffix: string }) {
@@ -70,7 +70,7 @@ export default function StatisticsSection() {
               color: "rgb(66, 77, 83)",
             }}
           >
-            Andela delivers the AI talent the market can't supply. Our continuous pipeline of AI engineer cohorts, released quarterly, is trained and assessed to build, deploy, and operate production AI systems.
+            GrowHR is designed for startups and SMBs that need modern HR without the enterprise price tag. Start with a free ATS, then grow into onboarding, payroll, and performance management as your team scales.
           </p>
         </div>
 
@@ -120,7 +120,7 @@ export default function StatisticsSection() {
               border: "1px solid rgb(0, 0, 0)",
             }}
           >
-            Book a discovery call
+            Start for Free
           </a>
           <a
             href="#"
@@ -138,7 +138,7 @@ export default function StatisticsSection() {
               border: "1px solid rgb(0, 0, 0)",
             }}
           >
-            Explore our model
+            View Pricing
           </a>
         </div>
       </div>

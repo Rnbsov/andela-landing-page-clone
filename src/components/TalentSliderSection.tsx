@@ -5,52 +5,52 @@ import Image from "next/image";
 
 const talentProfiles = [
   {
-    name: "Hammad T.",
-    role: "AI Solutions Architect",
-    former: "Banque Misr",
-    description: "Drives NLP, MLOps, and LLMOps innovation for high regulatory companies",
-    image: "/images/69c104f7e6691c10c50ab707_Hammad.png",
-    logo: "/images/68deefb09d4883a19f9f9785_Testimonial%20Image%20Container.png",
+    name: "Alina K.",
+    role: "Frontend Developer",
+    former: "Astana IT University",
+    description: "React & TypeScript specialist with 3 shipped production apps. Verified coding assessment score: 94%.",
+    image: "/images/staff-alina.jpg",
+    verified: true,
   },
   {
-    name: "Taiwo O.",
-    role: "AI Native Full-Stack Engineer",
-    former: "Fiserv",
-    description: "Builds AI-native, cloud platforms with Kubernetes Docker, and AWS.",
-    image: "/images/69c11613fbd8abfea21cd472_Taiwo.png",
-    logo: "/images/68deefeaacada62240afa229_Testimonial%20Image%20Container%20(1).png",
+    name: "Lavrentiy K.",
+    role: "Full-Stack Developer",
+    former: "SDU",
+    description: "React, Node.js & PostgreSQL stack. Built 2 full-stack student projects with 500+ active users. Verified score: 93%.",
+    image: "/images/staff-lavrentiy.webp",
+    verified: true,
   },
   {
-    name: "Syed A.",
-    role: "Senior Data Engineer",
-    former: "The Weather Company",
-    description: "Engineers scalable data platforms powering AI-driven analytics & efficiency",
-    image: "/images/69c11609b6e8cfff00067b93_Syed%20A.png",
-    logo: "/images/68def01646efdb3798594907_Testimonial%20Image%20Container%20(2).png",
+    name: "Janat B.",
+    role: "Data Analyst",
+    former: "NU",
+    description: "SQL, Python, Tableau. Built dashboards for 3 student research projects. GPA 3.9 in Data Science.",
+    image: "/images/staff-janattii.jpg",
+    verified: true,
   },
   {
-    name: "El-Moatasem M.",
-    role: "Mobile Developer (AI-Native)",
-    former: "IBM",
-    description: "Builds AI-native mobile apps with deep expertise in Swift and Objective-C.",
-    image: "/images/69c1161ae5c4226219fe8220_El%20Moatasem.png",
-    logo: "/images/68def039460b8ae841c65a48_Testimonial%20Image%20Container%20(3).png",
+    name: "Nurali M.",
+    role: "Backend Engineer",
+    former: "Satbayev University",
+    description: "Node.js & Go developer. Contributed to open-source CLI tools. Verified system design score: 91%.",
+    image: "/images/staff-nurali.jpg",
+    verified: true,
   },
   {
-    name: "Rachana B.",
-    role: "AI Systems Engineer",
-    former: "Deloitte",
-    description: "Deploys ML and GenAI models that power enterprise decision systems",
-    image: "/images/69c104ab6eb482509053c804_Rachana%20B.png",
-    logo: "/images/68def05f0aa3a69217347f03_Testimonial%20Image%20Container%20(4).png",
+    name: "Nuray S.",
+    role: "Marketing Specialist",
+    former: "KIMEP",
+    description: "Led 4 student marketing campaigns with 200K+ reach. Google Ads & Meta certified. Copywriting portfolio.",
+    image: "/images/staff-nuray.jpg",
+    verified: true,
   },
   {
-    name: "Muhammad S.",
-    role: "Agentic AI Developer",
-    former: "Amazon",
-    description: "Accelerates GenAI impact with expert LLM fine-tuning and scalable deployment.",
-    image: "/images/69c104d25250ac450d49c4c5_Muhammed.png",
-    logo: "/images/68def086e3a06c41a9a3b6ec_Testimonial%20Image%20Container%20(5).png",
+    name: "Tamer L.",
+    role: "DevOps Engineer",
+    former: "Eurasian National University",
+    description: "AWS & Docker certified. Built CI/CD pipelines for 5 university labs. Kubernetes hands-on experience.",
+    image: "/images/staff-tamer.jpg",
+    verified: true,
   },
 ];
 
@@ -85,18 +85,18 @@ export default function TalentSliderSection() {
                 color: "rgb(19, 33, 40)",
               }}
             >
-              Hire engineers trained to build modern AI systems
-            </h2>
-            <p 
-              className="mt-4 max-w-xl"
-              style={{
-                fontSize: "18px",
-                lineHeight: "27px",
-                color: "rgb(66, 77, 83)",
-              }}
-            >
-              Augment your team with AI engineers or deploy a fully-managed team to build and scale AI systems.
-            </p>
+            Discover pre-verified talent from the Grow marketplace
+          </h2>
+          <p 
+            className="mt-4 max-w-xl"
+            style={{
+              fontSize: "18px",
+              lineHeight: "27px",
+              color: "rgb(66, 77, 83)",
+            }}
+          >
+            Connect with verified student candidates, alumni, and professionals. Import profiles directly into your GrowHR hiring pipeline with one click.
+          </p>
           </div>
           
           <div className="flex gap-3 mt-6 lg:mt-0">
@@ -136,15 +136,31 @@ export default function TalentSliderSection() {
               </div>
               <div className="p-6">
                 <div className="flex items-center gap-3 mb-3">
-                  <Image
-                    src={profile.logo}
-                    alt={profile.former}
-                    width={40}
-                    height={40}
-                    className="w-10 h-10 rounded-full object-cover"
-                  />
+                  <div className="relative">
+                    <Image
+                      src={profile.image}
+                      alt={profile.name}
+                      width={40}
+                      height={40}
+                      className="w-10 h-10 rounded-full object-cover"
+                    />
+                    {profile.verified && (
+                      <div className="absolute -bottom-0.5 -right-0.5 w-4 h-4 bg-[#338632] rounded-full flex items-center justify-center border-2 border-white">
+                        <svg width="8" height="8" viewBox="0 0 12 12" fill="none">
+                          <path d="M2 6L5 9L10 3" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                        </svg>
+                      </div>
+                    )}
+                  </div>
                   <div>
-                    <h3 className="font-semibold" style={{ color: "rgb(19, 33, 40)" }}>{profile.name}</h3>
+                    <div className="flex items-center gap-1.5">
+                      <h3 className="font-semibold" style={{ color: "rgb(19, 33, 40)" }}>{profile.name}</h3>
+                      {profile.verified && (
+                        <span className="text-[10px] font-medium px-1.5 py-0.5 rounded-full bg-[#E8F0E8] text-[#338632]">
+                          Verified
+                        </span>
+                      )}
+                    </div>
                     <p className="text-sm" style={{ color: "rgb(113, 122, 126)" }}>{profile.role}</p>
                   </div>
                 </div>
@@ -152,7 +168,7 @@ export default function TalentSliderSection() {
                   {profile.description}
                 </p>
                 <p className="mt-2 text-xs" style={{ color: "rgb(161, 166, 169)" }}>
-                  Formerly at {profile.former}
+                  {profile.former}
                 </p>
               </div>
             </div>
@@ -176,7 +192,7 @@ export default function TalentSliderSection() {
               border: "1px solid rgb(0, 0, 0)",
             }}
           >
-            Book a discovery call
+            Start for Free
           </a>
           <a
             href="#"
@@ -194,7 +210,7 @@ export default function TalentSliderSection() {
               border: "1px solid rgb(0, 0, 0)",
             }}
           >
-            Explore our model
+            View Pricing
           </a>
         </div>
       </div>

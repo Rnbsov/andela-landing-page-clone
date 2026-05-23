@@ -27,6 +27,15 @@ const svgLogos: Logo[] = [
   { name: "LinkedIn", src: "/images/linkedin.svg", width: 120, height: 40, isSvg: true },
   { name: "OpenAI", src: "/images/openai.svg", width: 120, height: 40, isSvg: true },
   { name: "Docker", src: "/images/docker.svg", width: 120, height: 40, isSvg: true },
+  { name: "Notion", src: "/images/notion.svg", width: 120, height: 40, isSvg: true },
+  { name: "Figma", src: "/images/figma.svg", width: 100, height: 40, isSvg: true },
+  { name: "Discord", src: "/images/discord.svg", width: 120, height: 40, isSvg: true },
+  { name: "Zoom", src: "/images/zoom.svg", width: 120, height: 40, isSvg: true },
+  { name: "Twilio", src: "/images/twilio.svg", width: 110, height: 40, isSvg: true },
+  { name: "Redis", src: "/images/redis.svg", width: 110, height: 40, isSvg: true },
+  { name: "Supabase", src: "/images/supabase.svg", width: 120, height: 40, isSvg: true },
+  { name: "Dropbox", src: "/images/dropbox.svg", width: 120, height: 40, isSvg: true },
+  { name: "Atlassian", src: "/images/atlassian.svg", width: 120, height: 40, isSvg: true },
 ];
 
 // PNG logos from original Andela site extraction
@@ -47,7 +56,7 @@ const allLogos: Logo[] = [...svgLogos, ...pngLogos];
 export default function TrustedBySection() {
   return (
     <section className="py-16 bg-white border-t border-[#E8EBEA]">
-      <div className="max-w-[1440px] mx-auto px-20">
+      <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
         <p 
           className="text-center mb-10"
           style={{
@@ -62,7 +71,7 @@ export default function TrustedBySection() {
           Trusted by tech leaders
         </p>
         
-        <div className="flex flex-wrap items-center justify-center gap-12 lg:gap-16 opacity-70">
+        <div className="flex flex-wrap items-center justify-center gap-10 lg:gap-12 opacity-70">
           {allLogos.map((logo) => (
             <div key={logo.name} className="relative h-10 flex items-center justify-center">
               <Image

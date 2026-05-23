@@ -17,7 +17,7 @@ export default function TextRevealSection() {
               color: "rgb(19, 33, 40)",
             }}
           >
-            Connecting brilliance with opportunity
+            Start lean. Grow organically.
           </h2>
           <p 
             className="mt-8 max-w-3xl mx-auto"
@@ -27,7 +27,7 @@ export default function TextRevealSection() {
               color: "rgb(66, 77, 83)",
             }}
           >
-            Andela exists to bridge that gap. We identify, develop, and connect the world's brightest technologists with opportunities that match their potential — regardless of where they were born.
+            Traditional HRIS systems are bulky, expensive, and disconnected. GrowHR starts with what you actually need — recruiting — and expands into a full HR suite as your team grows. No 6-month implementation. No paying for features you do not use.
           </p>
           <div className="mt-8">
             <a
@@ -46,7 +46,7 @@ export default function TextRevealSection() {
                 border: "1px solid rgb(0, 0, 0)",
               }}
             >
-              Book a discovery call
+              See How It Works
             </a>
           </div>
         </div>

@@ -4,25 +4,25 @@ import React from "react";
 
 const testimonials = [
   {
-    quote: "We have a blended team from Europe, Kenya, Brazil, India, and North America. They integrated with our teams seamlessly — and helped us deliver better solutions, faster.",
-    author: "Kathy Rudy",
-    role: "Chief Data and Analytics Officer",
-    company: "International Service Group",
-    logo: "/images/68dc0fa8e1d6ed4dfa9e592e_isg.png",
+    quote: "We moved from spreadsheets to GrowHR in a week. The ATS alone saved us 10 hours per week on candidate tracking and interview scheduling.",
+    author: "Nurali Yerzhan",
+    role: "Head of People Operations",
+    company: "TechStart Kazakhstan",
+    logo: "/images/6913ca962244712318b37576_Lattice_idYmLD7Ypk_0%201.png",
   },
   {
-    quote: "It has become clear who our top tier vendors in terms of quality and partnership are, and there is no doubt Andela is at the top of that list.",
-    author: "Aaron Moskowitz",
-    role: "VP of Data Engineering",
-    company: "Goldman Sachs",
-    logo: "/images/68dc10bcf4385aec6f578ff6_Reviewer%20Logo%20Container.png",
+    quote: "GrowHR integration with Grow student marketplace gave us access to pre-verified candidates. Our time-to-hire dropped from 45 days to 18 days.",
+    author: "Timur Rakhat",
+    role: "CTO",
+    company: "DataFlow Solutions",
+    logo: "/images/6913ca963fb37126e549c161_Gopuff_idL4KxNiH7_0%201.png",
   },
   {
-    quote: "With Andela, we've broken down geographical borders to find talent where and when we need it — resulting in cost savings and building solutions faster than ever before.",
-    author: "Mark Schaefer",
-    role: "Sr. Director of Worldwide Partners",
-    company: "GitHub",
-    logo: "/images/68dc10c43ddeed7cedcca852_Reviewer%20Logo%20Container%20(1).png",
+    quote: "As a 50-person company, we did not need SAP. GrowHR gave us everything — recruiting, onboarding, and time-off — at a fraction of the cost.",
+    author: "Aida Karimova",
+    role: "HR Director",
+    company: "GreenLeaf Tech",
+    logo: "/images/6913ca96845e6f0707fbd252_The%20Weather%20Company_idFDba8mcm_1%201.png",
   },
 ];
 
@@ -44,11 +44,11 @@ export default function StoryCardsSection() {
                 ))}
               </div>
               
-              <blockquote 
+              <blockquote
                 className="text-lg leading-relaxed mb-6"
                 style={{ color: "rgb(43, 55, 61)" }}
               >
-                "{story.quote}"
+                &ldquo;{story.quote}&rdquo;
               </blockquote>
               
               <div className="flex items-center gap-4">

@@ -4,34 +4,35 @@ import React from "react";
 import Image from "next/image";
 
 const footerLinks = {
-  "Train & build AI": [
-    "Data Readiness for AI",
-    "AI model alignment",
-    "Enterprise AI retrieval",
-    "AI in Production",
+  "Recruiting": [
+    "Job Posting & ATS",
+    "Candidate Pipeline",
+    "Resume Parsing",
+    "Interview Scheduling",
   ],
-  "Hire AI engineers": [
-    "AI Application Engineering",
-    "AI Systems Engineering",
-    "Platform Engineering",
+  "HR Core": [
+    "Employee Onboarding",
+    "Directory & Org Chart",
+    "Document Management",
+    "Time-Off Tracking",
   ],
-  "For talent": [
-    "Building with Andela",
-    "Find Opportunities",
-    "Help Center",
-    "Codewars",
+  "Full Suite": [
+    "Payroll Integration",
+    "Performance Reviews",
+    "Analytics Dashboard",
+    "Compliance Tools",
   ],
-  "About": [
-    "About Us",
-    "Why Andela?",
-    "Press & Media",
+  "Company": [
+    "About GrowHR",
+    "Pricing",
+    "Blog",
     "Careers",
   ],
-  "Upskill teams on AI": [
-    "LLM Engineering",
-    "Agentic AI",
-    "AI In Production",
-    "AI Leadership",
+  "Support": [
+    "Help Center",
+    "API Docs",
+    "Integrations",
+    "Contact Us",
   ],
 };
 
@@ -66,14 +67,15 @@ export default function Footer() {
         </div>
         
         <div className="pt-8 border-t border-[#E8EBEA] flex flex-col md:flex-row items-center justify-between gap-4">
-          <div className="flex items-center gap-4">
+          <div className="flex items-center gap-2">
             <Image
-              src="/images/69b2b87d88b723bf4373d094_andela_logo.svg"
-              alt="Andela"
-              width={100}
-              height={30}
+              src="/images/grow-logo.png"
+              alt="GrowHR"
+              width={24}
+              height={24}
               className="h-6 w-auto"
             />
+            <span className="font-semibold text-[#10292C]">GrowHR</span>
           </div>
           
           <div className="flex items-center gap-6">

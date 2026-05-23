@@ -3,6 +3,7 @@
 import React, { useState, useRef, useEffect } from "react";
 import { cn } from "@/lib/utils";
 import Image from "next/image";
+import Link from "next/link";
 
 interface DropdownItem {
   icon: React.ReactNode;
@@ -18,66 +19,66 @@ interface NavDropdown {
   ctaHref?: string;
 }
 
-const hireDropdownItems: DropdownItem[] = [
+const recruitDropdownItems: DropdownItem[] = [
   {
     icon: <BuildersIcon />,
-    title: "Builders",
-    description: "AI Application Engineering",
-    href: "/ai-engineers#builders",
+    title: "Job Posting & ATS",
+    description: "Create, publish, and track job applications",
+    href: "/recruiting#job-posting",
   },
   {
     icon: <IntegratorsIcon />,
-    title: "Integrators",
-    description: "AI Systems Engineering",
-    href: "/ai-engineers#integrators",
+    title: "Candidate Pipeline",
+    description: "Drag-and-drop pipeline from applied to hired",
+    href: "/recruiting#pipeline",
   },
   {
     icon: <ScalersIcon />,
-    title: "Scalers",
-    description: "AI Platform & Production Engineering",
-    href: "/ai-engineers#scalers",
+    title: "Resume Parsing",
+    description: "AI-powered resume extraction and scoring",
+    href: "/recruiting#parsing",
   },
 ];
 
-const upskillDropdownItems: DropdownItem[] = [
+const hrDropdownItems: DropdownItem[] = [
   {
     icon: <SparkleIcon />,
-    title: "Andela's AI curriculum",
-    description: "Upskill your workforce to power AI in production.",
-    href: "/ai-training#ai-curriculum",
+    title: "Employee Onboarding",
+    description: "Digital checklists and welcome workflows",
+    href: "/hr#onboarding",
   },
   {
     icon: <PeopleIcon />,
-    title: "Why Andela for learning?",
-    description: "Andela has trained 200K technologists since 2014.",
-    href: "/ai-training#orgs-reskill",
+    title: "Directory & Org Chart",
+    description: "Company-wide employee directory",
+    href: "/hr#directory",
   },
   {
     icon: <RefreshIcon />,
-    title: "Andela's continuous learning framework",
-    description: "Assess. Learn. Validate. Repeat.",
-    href: "/ai-training#ltv",
+    title: "Time-Off Management",
+    description: "Leave requests, approvals, and balances",
+    href: "/hr#timeoff",
   },
 ];
 
 const talentDropdownItems: DropdownItem[] = [
   {
     icon: <PersonIcon />,
-    title: "Talent experience",
-    description: "Learn about building with Andela.",
-    href: "/for-talent",
+    title: "Grow Marketplace",
+    description: "Connect with verified student candidates",
+    href: "/marketplace",
   },
   {
     icon: <AcademyIcon />,
-    title: "AI Academy",
-    description: "Level up your career with AI mastery.",
-    href: "/ai-academy",
+    title: "Grow Score",
+    description: "Verified skills and activity scoring",
+    href: "/grow-score",
   },
   {
     icon: <HelpIcon />,
     title: "Help center",
     description: "How can we help you?",
-    href: "https://help.andela.com/hc/en-us",
+    href: "/help",
   },
 ];
 
@@ -85,28 +86,28 @@ const aboutDropdownItems: DropdownItem[] = [
   {
     icon: <LogoIcon />,
     title: "About us",
-    description: "We connect brilliance with opportunity",
+    description: "HR that grows with your company",
     href: "/about",
   },
   {
     icon: <TargetIcon />,
-    title: "Why Andela?",
-    description: "The human layer for enterprise AI",
-    href: "/why-andela",
+    title: "Why GrowHR?",
+    description: "Start lean, grow organically, pay for what you use",
+    href: "/why-growhr",
   },
   {
     icon: <MediaIcon />,
-    title: "Press & media",
-    description: "See Andela mentioned in the news",
-    href: "/newsroom",
+    title: "Pricing",
+    description: "Free starter plan, scale as you grow",
+    href: "/pricing",
   },
 ];
 
 const navDropdowns: NavDropdown[] = [
-  { label: "Hire AI engineers", items: hireDropdownItems, ctaText: "Learn about our AI engineers", ctaHref: "/ai-engineers" },
-  { label: "Upskill teams on AI", items: upskillDropdownItems, ctaText: "Explore all training programs", ctaHref: "/ai-training" },
-  { label: "For talent", items: talentDropdownItems, ctaText: "Learn about building with Andela", ctaHref: "/for-talent" },
-  { label: "About", items: aboutDropdownItems, ctaText: "Learn about Andela", ctaHref: "/about" },
+  { label: "Recruiting", items: recruitDropdownItems, ctaText: "Explore recruiting features", ctaHref: "/recruiting" },
+  { label: "HR Core", items: hrDropdownItems, ctaText: "Explore HR features", ctaHref: "/hr" },
+  { label: "Talent", items: talentDropdownItems, ctaText: "Learn about Grow marketplace", ctaHref: "/marketplace" },
+  { label: "About", items: aboutDropdownItems, ctaText: "Learn about GrowHR", ctaHref: "/about" },
 ];
 
 export default function Navbar() {
@@ -139,7 +140,7 @@ export default function Navbar() {
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-[72px]">
           {/* Logo */}
-          <a href="/" className="flex items-center gap-2 flex-shrink-0">
+          <Link href="/" className="flex items-center gap-2 flex-shrink-0">
             <Image
               src="/images/grow-logo.png"
               alt="GrowHR Logo"
@@ -148,7 +149,7 @@ export default function Navbar() {
               className="h-8 w-auto"
             />
             <span className="text-xl font-semibold text-[#10292C]">GrowHR</span>
-          </a>
+          </Link>
 
           {/* Desktop Navigation */}
           <nav className="hidden lg:flex items-center gap-1">
@@ -256,31 +257,31 @@ export default function Navbar() {
                 <div className="absolute top-full right-0 pt-2 w-[280px]">
                   <div className="bg-white rounded-xl shadow-lg border border-[#E8EBEA] p-4">
                     <div className="space-y-2">
-                      <a href="https://client.andela.com/sign-in" target="_blank" className="flex items-center gap-3 p-3 rounded-lg hover:bg-[#F5F7F6] transition-colors">
+                      <a href="/login" className="flex items-center gap-3 p-3 rounded-lg hover:bg-[#F5F7F6] transition-colors">
                         <div className="w-8 h-8 rounded-lg bg-[#F5F7F6] flex items-center justify-center text-[#717A7E]">
                           <ClientIcon />
                         </div>
                         <div>
-                          <div className="font-medium text-[#10292C] text-sm">For client</div>
-                          <div className="text-xs text-[#717A7E]">Manage your hires</div>
+                          <div className="font-medium text-[#10292C] text-sm">For companies</div>
+                          <div className="text-xs text-[#717A7E]">Manage your hiring pipeline</div>
                         </div>
                       </a>
-                      <a href="https://talent.andela.com/" target="_blank" className="flex items-center gap-3 p-3 rounded-lg hover:bg-[#F5F7F6] transition-colors">
+                      <a href="/login" className="flex items-center gap-3 p-3 rounded-lg hover:bg-[#F5F7F6] transition-colors">
                         <div className="w-8 h-8 rounded-lg bg-[#F5F7F6] flex items-center justify-center text-[#717A7E]">
                           <TalentIcon />
                         </div>
                         <div>
-                          <div className="font-medium text-[#10292C] text-sm">Login for talent</div>
-                          <div className="text-xs text-[#717A7E]">Find your next opportunity.</div>
+                          <div className="font-medium text-[#10292C] text-sm">For employees</div>
+                          <div className="text-xs text-[#717A7E]">Access your HR portal</div>
                         </div>
                       </a>
-                      <a href="https://payroll.andela.com" target="_blank" className="flex items-center gap-3 p-3 rounded-lg hover:bg-[#F5F7F6] transition-colors">
+                      <a href="/login" className="flex items-center gap-3 p-3 rounded-lg hover:bg-[#F5F7F6] transition-colors">
                         <div className="w-8 h-8 rounded-lg bg-[#F5F7F6] flex items-center justify-center text-[#717A7E]">
                           <PayIcon />
                         </div>
                         <div>
-                          <div className="font-medium text-[#10292C] text-sm">Andela pay</div>
-                          <div className="text-xs text-[#717A7E]">Track and manage your payouts.</div>
+                          <div className="font-medium text-[#10292C] text-sm">GrowHR admin</div>
+                          <div className="text-xs text-[#717A7E]">Admin dashboard</div>
                         </div>
                       </a>
                     </div>
@@ -291,10 +292,10 @@ export default function Navbar() {
 
             {/* CTA Button */}
             <a
-              href="/discovery-call"
+              href="/signup"
               className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#10292C] text-white text-sm font-medium rounded-lg hover:bg-[#1a3a3d] transition-colors"
             >
-              Book a discovery call
+              Start Free
               <svg width="16" height="16" viewBox="0 0 20 20" fill="none">
                 <path
                   d="M9.9987 3.33594L8.8237 4.51094L13.4737 9.16927H3.33203V10.8359H13.4737L8.8237 15.4943L9.9987 16.6693L16.6654 10.0026L9.9987 3.33594Z"
@@ -339,10 +340,10 @@ export default function Navbar() {
               ))}
               <div className="pt-4 space-y-3">
                 <a
-                  href="/discovery-call"
+                  href="/signup"
                   className="block w-full text-center px-5 py-2.5 bg-[#10292C] text-white text-sm font-medium rounded-lg"
                 >
-                  Book a discovery call
+                  Start Free
                 </a>
               </div>
             </div>

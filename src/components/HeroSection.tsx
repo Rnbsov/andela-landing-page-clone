@@ -24,7 +24,7 @@ export default function HeroSection() {
               maxWidth: "791px",
             }}
           >
-            The Human Layer Powering Production AI
+            HR That Grows With Your Company
           </h1>
 
           <p
@@ -39,7 +39,7 @@ export default function HeroSection() {
               maxWidth: "768px",
             }}
           >
-            Andela provides the human compute layer behind modern AI systems — training models, deploying AI-native engineers, and upskilling workforces.
+            GrowHR is a modern, integrated HR and recruiting platform. Start lean with recruiting and grow organically into a full HR suite as your company scales.
           </p>
 
           {/* Check items */}
@@ -47,7 +47,7 @@ export default function HeroSection() {
             className="flex flex-row items-center justify-center"
             style={{ gap: "16px", maxWidth: "1280px" }}
           >
-            {["Train & build AI systems", "Deploy AI-native engineers", "Upskill your workforce for AI"].map(
+            {["Smart recruiting & ATS", "Employee onboarding & HR core", "Payroll & performance reviews"].map(
               (item) => (
                 <div key={item} className="flex items-center gap-2">
                   <svg
@@ -105,7 +105,7 @@ export default function HeroSection() {
               border: "1px solid rgb(0, 0, 0)",
             }}
           >
-            Book a discovery call
+            Start Free — No Credit Card
           </a>
           <a
             href="#"
@@ -123,7 +123,7 @@ export default function HeroSection() {
               border: "1px solid rgb(0, 0, 0)",
             }}
           >
-            Take AI Maturity Assessment
+            View Pricing
           </a>
         </div>
 

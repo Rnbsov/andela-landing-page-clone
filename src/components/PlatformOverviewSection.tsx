@@ -4,34 +4,35 @@ import React from "react";
 
 const pillars = [
   {
-    title: "Blended Teams",
-    subtitle: "Deploy AI-native engineers into production systems",
+    title: "Phase 1: Recruiting",
+    subtitle: "Start lean with a powerful ATS and candidate pipeline",
     features: [
-      "Builders: AI application engineers",
-      "Integrators: AI systems and infrastructure engineers",
-      "Scalers: AI platform and production engineers",
+      "Job posting & management with rich templates",
+      "Applicant tracking with drag-and-drop pipeline",
+      "AI-powered resume parsing & candidate profiles",
+      "Interview scheduling & feedback forms",
     ],
     cta: "Learn more",
   },
   {
-    title: "AI SYSTEM DEVELOPMENT",
-    subtitle: "Train models and build production AI systems",
+    title: "Phase 2: HR Core",
+    subtitle: "Add onboarding, directory, and document management",
     features: [
-      "Data Readiness for AI: ingestion, annotation, governance",
-      "AI Model Alignment: fine-tuning, RLHF, model optimization",
-      "Enterprise AI Retrieval: RAG, AI knowledge governance",
-      "AI in Production: agentic AI & AI deployment systems",
+      "Digital onboarding checklists & welcome sequences",
+      "Employee directory with org chart visualization",
+      "Document management with e-signatures",
+      "Time-off management with calendar integration",
     ],
     cta: "Learn more",
   },
   {
-    title: "Training as a Service (TaaS)",
-    subtitle: "Upskill your engineering workforce for AI",
+    title: "Phase 3: Full HR Suite",
+    subtitle: "Complete HRIS with payroll, reviews, and analytics",
     features: [
-      "LLM engineering: RAG systems & model fine-tuning",
-      "Agentic AI systems: architecture & multi-step workflows",
-      "AI in production: LLMOps, observability & CI/CD",
-      "AI strategy & leadership: alignment, compliance and adoption",
+      "Full HRIS with employee records & benefits",
+      "Payroll integration with tax computation",
+      "Performance reviews with 360° feedback",
+      "Advanced analytics & workforce planning",
     ],
     cta: "Learn more",
   },
@@ -53,7 +54,7 @@ export default function PlatformOverviewSection() {
               color: "rgb(19, 33, 40)",
             }}
           >
-            One platform to hire, build AI, and upskill teams
+            One platform to recruit, manage, and grow your team
           </h2>
           <p 
             className="mt-5"
@@ -63,7 +64,7 @@ export default function PlatformOverviewSection() {
               color: "rgb(66, 77, 83)",
             }}
           >
-            Access AI engineers, production delivery, and workforce training in a single platform designed for enterprise AI transformation.
+            GrowHR starts with recruiting and organically expands into a full HR suite. Use 100% of features — pay for what you use.
           </p>
         </div>
 
@@ -131,7 +132,7 @@ export default function PlatformOverviewSection() {
               border: "1px solid rgb(0, 0, 0)",
             }}
           >
-            Book a discovery call
+            Start for Free
           </a>
         </div>
       </div>

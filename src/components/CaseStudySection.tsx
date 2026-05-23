@@ -5,31 +5,31 @@ import Image from "next/image";
 
 const caseStudies = [
   {
-    id: "zendesk",
-    company: "Zendesk",
-    title: "Resolving 100K Tickets with AI-Powered Zendesk",
-    description: "Transforming 100K backlogged tickets into a streamlined, growth-driving customer support engine.",
-    stat: "3x",
-    statLabel: "Reduced resolution times",
+    id: "techstart",
+    company: "TechStart",
+    title: "TechStart Cuts Time-to-Hire by 60% with GrowHR",
+    description: "A 30-person tech startup replaced spreadsheets with GrowHR's ATS, reducing average time-to-hire from 45 days to 18 days.",
+    stat: "60%",
+    statLabel: "Faster time-to-hire",
     image: "/images/69377337daf11bebf1ff677b_2.jpg",
   },
   {
-    id: "gopuff",
-    company: "GoPuff",
-    title: "GoPuff Boosts Uptime with Azure Flex & HA Postgres",
-    description: "Strengthening backend performance from failure-prone to always-on for real-time operations.",
-    stat: "80%",
-    statLabel: "Database uptime boost",
-    image: "/images/6937735139516d07b5f2dddd_image%20(1).png",
+    id: "greenleaf",
+    company: "GreenLeaf",
+    title: "GreenLeaf Scales from 20 to 200 Employees",
+    description: "A growing ecommerce company used GrowHR's phased approach — starting with recruiting, then adding onboarding and time-off management as they scaled.",
+    stat: "10x",
+    statLabel: "Team size growth managed",
+    image: "/images/case-study-1.jpg",
   },
   {
-    id: "sofi",
-    company: "SoFi",
-    title: "SoFi Powers AI-Driven Risk Intelligence",
-    description: "Transforming risk management from reactive protection to real-time, AI-powered fraud detection and decisioning.",
-    stat: "33%",
-    statLabel: "Faster project delivery",
-    image: "/images/693771ef14adc53803408908_Frame%202087327136.png",
+    id: "dataflow",
+    company: "DataFlow",
+    title: "DataFlow Taps Grow Student Marketplace for Talent",
+    description: "By connecting GrowHR to the Grow student marketplace, DataFlow hired 15 verified interns who converted to full-time roles within 6 months.",
+    stat: "92%",
+    statLabel: "Intern-to-hire conversion",
+    image: "/images/case-study-2.jpg",
   },
 ];
 
@@ -56,7 +56,7 @@ export default function CaseStudySection() {
               color: "rgb(19, 33, 40)",
             }}
           >
-            Leading enterprises build and scale AI with Andela.
+            Companies of all sizes grow their teams with GrowHR.
           </h2>
           <p 
             className="mt-4 max-w-2xl mx-auto"
@@ -66,7 +66,7 @@ export default function CaseStudySection() {
               color: "rgb(66, 77, 83)",
             }}
           >
-            Proven AI engineering expertise, trusted partnerships, and results in production.
+            From startups to mid-market companies — see how GrowHR transforms recruiting and HR operations.
           </p>
         </div>
 
@@ -178,7 +178,7 @@ export default function CaseStudySection() {
               border: "1px solid rgb(0, 0, 0)",
             }}
           >
-            Book a discovery call
+            Start for Free
           </a>
           <a
             href="#"
@@ -196,7 +196,7 @@ export default function CaseStudySection() {
               border: "1px solid rgb(0, 0, 0)",
             }}
           >
-            Explore our model
+            View Pricing
           </a>
         </div>
       </div>

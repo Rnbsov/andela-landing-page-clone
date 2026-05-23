@@ -19,7 +19,7 @@ export default function FooterCTASection() {
               color: "#FFFFFF",
             }}
           >
-            Accelerate how your organization builds and scales production AI
+            GrowHR — HR that grows with you
           </h2>
           <p 
             className="mt-6"
@@ -29,7 +29,7 @@ export default function FooterCTASection() {
               color: "rgb(161, 166, 169)",
             }}
           >
-            Deploy AI engineers, build production AI systems, and upskill your teams to scale enterprise AI.
+            Start with a free ATS. Add onboarding, payroll, and performance management as your team grows. No credit card required.
           </p>
           
           <div className="mt-10">
@@ -49,7 +49,7 @@ export default function FooterCTASection() {
                 border: "1px solid rgb(51, 134, 50)",
               }}
             >
-              Book a discovery call
+              Start for Free
             </a>
           </div>
         </div>
@@ -65,7 +65,7 @@ export default function FooterCTASection() {
                 lineHeight: "24px",
               }}
             >
-              Weekly insights on building AI — join 90,964 subscribers.
+              Weekly HR insights — join 5,000+ people leaders.
             </p>
             <div className="flex flex-col sm:flex-row gap-3">
               <input

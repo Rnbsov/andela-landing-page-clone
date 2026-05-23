@@ -4,21 +4,21 @@ import React from "react";
 
 const blogPosts = [
   {
-    category: "The Big Idea",
-    title: "The 24/7 Delivery Cycle Starts with AI-Powered DevOps",
-    excerpt: "The AI train for software development, that is. More than 75% of developers use artificial intelligence at least once a day for core duties like writing",
+    category: "HR Strategy",
+    title: "Why Startups Should Skip Enterprise HRIS in Year 1",
+    excerpt: "Enterprise HRIS systems take 6 months to implement and cost $50K+. For a 10-person startup, that's overkill. Here's how to start lean and grow organically.",
     readTime: "5 min read",
   },
   {
-    category: "Genius room",
-    title: "Inside the Architecture of Self-Improving LLM Agents",
-    excerpt: "As LLMs like GPT-4 become more powerful, the question is no longer \"What can they generate?\" but \"How can we make them think in loops?\"",
+    category: "Recruiting",
+    title: "The Future of Hiring: Verified Candidates Over Resumes",
+    excerpt: "Traditional resumes are easy to inflate. Verified skill scores, portfolio projects, and university-backed credentials are changing how companies evaluate talent.",
     readTime: "8 min read",
   },
   {
-    category: "The Big Idea",
-    title: "How Tech Leaders Can Win the AI Talent War",
-    excerpt: "The AI talent wars that were \"heating up\" are now reaching nuclear levels. The talent shortage has obliterated the traditional hiring process.",
+    category: "People Ops",
+    title: "Building a Hiring Process That Scales From 10 to 1000",
+    excerpt: "The hiring process that works for 10 people breaks at 50. Learn how to build an ATS-driven, structured process that scales with your company's growth.",
     readTime: "6 min read",
   },
 ];
@@ -45,18 +45,18 @@ export default function BlogSection() {
                 color: "rgb(19, 33, 40)",
               }}
             >
-              Insights for leaders building AI systems
-            </h2>
-            <p 
-              className="mt-4 max-w-xl"
-              style={{
-                fontSize: "18px",
-                lineHeight: "27px",
-                color: "rgb(66, 77, 83)",
-              }}
-            >
-              Research, analysis, and perspectives on building, deploying, and scaling AI systems.
-            </p>
+            Insights for modern people leaders
+          </h2>
+          <p 
+            className="mt-4 max-w-xl"
+            style={{
+              fontSize: "18px",
+              lineHeight: "27px",
+              color: "rgb(66, 77, 83)",
+            }}
+          >
+            Research, analysis, and practical guides on recruiting, onboarding, and scaling HR operations.
+          </p>
           </div>
           
           <a
