@@ -9,8 +9,27 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "The Human Layer Powering Production AI | Andela",
-  description: "Andela provides the human compute layer behind modern AI systems — training models, deploying AI-native engineers, and upskilling workforces.",
+  title: "GrowHR — HR That Grows With Your Company",
+  description: "Integrated recruiting & HR platform for startups and growing teams. ATS, hiring pipeline, and HR core — all in one place.",
+  openGraph: {
+    title: "GrowHR — HR That Grows With Your Company",
+    description: "Integrated recruiting & HR platform for startups and growing teams. Start free, scale as you grow.",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "GrowHR — Integrated recruiting and HR platform",
+      },
+    ],
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "GrowHR — HR That Grows With Your Company",
+    description: "Integrated recruiting & HR platform for startups and growing teams.",
+    images: ["/og-image.png"],
+  },
 };
 
 export default function RootLayout({
