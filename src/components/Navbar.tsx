@@ -139,14 +139,15 @@ export default function Navbar() {
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-[72px]">
           {/* Logo */}
-          <a href="/" className="flex-shrink-0">
+          <a href="/" className="flex items-center gap-2 flex-shrink-0">
             <Image
-              src="/images/6968e77e11ee5e447502ccff_andela_logo.svg"
-              alt="Andela"
-              width={120}
+              src="/images/grow-logo.png"
+              alt="GrowHR Logo"
+              width={32}
               height={32}
               className="h-8 w-auto"
             />
+            <span className="text-xl font-semibold text-[#10292C]">GrowHR</span>
           </a>
 
           {/* Desktop Navigation */}

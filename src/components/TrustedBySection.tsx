@@ -16,6 +16,17 @@ const svgLogos: Logo[] = [
   { name: "Microsoft", src: "/images/microsoft.svg", width: 120, height: 40, isSvg: true },
   { name: "GitHub", src: "/images/github.svg", width: 120, height: 40, isSvg: true },
   { name: "Coursera", src: "/images/coursera.svg", width: 130, height: 40, isSvg: true },
+  { name: "Netflix", src: "/images/netflix.svg", width: 120, height: 40, isSvg: true },
+  { name: "Spotify", src: "/images/spotify.svg", width: 120, height: 40, isSvg: true },
+  { name: "Slack", src: "/images/slack.svg", width: 120, height: 40, isSvg: true },
+  { name: "Stripe", src: "/images/stripe.svg", width: 100, height: 40, isSvg: true },
+  { name: "Shopify", src: "/images/shopify.svg", width: 120, height: 40, isSvg: true },
+  { name: "Airbnb", src: "/images/airbnb.svg", width: 120, height: 40, isSvg: true },
+  { name: "Salesforce", src: "/images/salesforce.svg", width: 120, height: 40, isSvg: true },
+  { name: "IBM", src: "/images/ibm.svg", width: 100, height: 40, isSvg: true },
+  { name: "LinkedIn", src: "/images/linkedin.svg", width: 120, height: 40, isSvg: true },
+  { name: "OpenAI", src: "/images/openai.svg", width: 120, height: 40, isSvg: true },
+  { name: "Docker", src: "/images/docker.svg", width: 120, height: 40, isSvg: true },
 ];
 
 // PNG logos from original Andela site extraction
