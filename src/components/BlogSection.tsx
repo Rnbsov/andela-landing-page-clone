@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Image from "next/image";
 
 const blogPosts = [
   {
@@ -8,18 +9,21 @@ const blogPosts = [
     title: "Why Startups Should Skip Enterprise HRIS in Year 1",
     excerpt: "Enterprise HRIS systems take 6 months to implement and cost $50K+. For a 10-person startup, that's overkill. Here's how to start lean and grow organically.",
     readTime: "5 min read",
+    image: "/images/blog-placeholder.jpg",
   },
   {
     category: "Recruiting",
     title: "The Future of Hiring: Verified Candidates Over Resumes",
     excerpt: "Traditional resumes are easy to inflate. Verified skill scores, portfolio projects, and university-backed credentials are changing how companies evaluate talent.",
     readTime: "8 min read",
+    image: "/images/blog-placeholder.jpg",
   },
   {
     category: "People Ops",
     title: "Building a Hiring Process That Scales From 10 to 1000",
     excerpt: "The hiring process that works for 10 people breaks at 50. Learn how to build an ATS-driven, structured process that scales with your company's growth.",
     readTime: "6 min read",
+    image: "/images/blog-placeholder.jpg",
   },
 ];
 
@@ -77,13 +81,13 @@ export default function BlogSection() {
               key={post.title}
               className="group bg-white rounded-2xl overflow-hidden border border-[#E8EBEA] hover:shadow-lg transition-all duration-300"
             >
-              <div className="h-48 bg-gradient-to-br from-[#F0F4F3] to-[#E8F0E8] flex items-center justify-center">
-                <div className="w-16 h-16 rounded-xl bg-white/80 flex items-center justify-center">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" className="text-[#338632]">
-                    <path d="M4 19.5A2.5 2.5 0 016.5 17H20" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                    <path d="M6.5 2H20V22H6.5A2.5 2.5 0 014 19.5V4.5A2.5 2.5 0 016.5 2Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                  </svg>
-                </div>
+              <div className="h-48 relative overflow-hidden">
+                <Image
+                  src={post.image}
+                  alt={post.title}
+                  fill
+                  className="object-cover group-hover:scale-105 transition-transform duration-300"
+                />
               </div>
               
               <div className="p-6">
